@@ -1,0 +1,12 @@
+---
+description: Check the change you just made. Full QA and Bugbot run once a day.
+alwaysApply: true
+---
+
+# Daily QA and Bugbot
+
+After a code change, check the behavior you changed: the tests for that diff, and the one user flow it touches.
+
+Do not run a full product QA, a Playwright sweep of the critical flows, or a review of the whole diff. Full product QA runs once a day, and only when the repo changed since the last QA.
+
+Bugbot runs once a day on open pull requests whose head changed since the last Bugbot review. Do not wait for Bugbot on each push, and do not comment `bugbot run` or `cursor review`.
